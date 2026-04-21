@@ -1,0 +1,15 @@
+# WhatsApp source images (already copied to /images/)
+WhatsApp Image*
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local

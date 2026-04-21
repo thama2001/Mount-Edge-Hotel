@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Admin Dashboard - Mount Edge Hotel Management System">
+    <title>Admin Dashboard | Mount Edge Hotel</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Login Screen -->
+    <div class="admin-login" id="admin-login" style="display:flex;">
+        <div class="login-card">
+            <div class="login-header">
+                <h1>Mount Edge Hotel</h1>
+                <p>Admin Dashboard</p>
+            </div>
+            <form id="admin-login-form">
+                <div class="form-group">
+                    <label for="admin-username">Username</label>
+                    <input type="text" id="admin-username" required placeholder="Enter username" autocomplete="username">
+                </div>
+                <div class="form-group">
+                    <label for="admin-password">Password</label>
+                    <input type="password" id="admin-password" required placeholder="Enter password" autocomplete="current-password">
+                </div>
+                <p class="form-error" id="login-error"></p>
+                <button type="submit" id="admin-login-btn" class="btn btn-primary btn-block">Login</button>
+                <p class="login-note">Demo: admin / mountedge2024</p>
+            </form>
+            <a href="index.html" class="login-back">&larr; Back to Website</a>
+        </div>
+    </div>
+
+    <!-- Dashboard -->
+    <div class="admin-dashboard" id="admin-dashboard" style="display:none;">
+        <!-- Admin Top Bar -->
+        <div class="admin-topbar">
+            <div class="admin-topbar-left">
+                <button class="admin-sidebar-toggle" id="sidebarToggle" aria-label="Toggle sidebar">&#9776;</button>
+                <h2>Mount Edge Hotel - Admin</h2>
+            </div>
+            <div class="admin-topbar-right">
+                <button class="btn btn-secondary btn-sm" id="admin-refresh-btn">Refresh</button>
+                <a href="index.html" class="btn btn-secondary btn-sm">View Site</a>
+                <button class="btn btn-danger btn-sm" id="admin-logout-btn">Logout</button>
+            </div>
+        </div>
+
+        <div class="admin-layout">
+            <!-- Sidebar -->
+            <aside class="admin-sidebar" id="adminSidebar">
+                <nav class="sidebar-nav">
+                    <a href="#" class="admin-nav-item active" data-section="overview">
+                        <span class="nav-icon">&#128200;</span> Overview
+                    </a>
+                    <a href="#" class="admin-nav-item" data-section="bookings">
+                        <span class="nav-icon">&#128197;</span> Bookings
+                    </a>
+                    <a href="#" class="admin-nav-item" data-section="rooms">
+                        <span class="nav-icon">&#128716;</span> Rooms
+                    </a>
+                    <a href="#" class="admin-nav-item" data-section="guests">
+                        <span class="nav-icon">&#128101;</span> Guests
+                    </a>
+                    <a href="#" class="admin-nav-item" data-section="revenue">
+                        <span class="nav-icon">&#128176;</span> Revenue
+                    </a>
+                </nav>
+                <div class="admin-sidebar-footer">
+                    <button class="btn btn-accent btn-block btn-sm" id="admin-sample-data-btn">Load Sample Data</button>
+                </div>
+            </aside>
+
+            <!-- Main Content Area (populated by admin.js) -->
+            <main class="admin-main" id="dashboard-content">
+                <div class="loading-spinner">
+                    <div class="spinner"></div>
+                    <p>Loading dashboard...</p>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <script src="js/config.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/admin.js"></script>
+</body>
+</html>

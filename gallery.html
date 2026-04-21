@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="View photos of Mount Edge Hotel, Nuwara Eliya - rooms, facilities, surroundings, and beautiful mountain views.">
+    <title>Gallery | Mount Edge Hotel</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-text">Mount Edge</span>
+                <span class="logo-sub">Hotel</span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="rooms.html" class="nav-link">Rooms</a></li>
+                <li><a href="facilities.html" class="nav-link">Facilities</a></li>
+                <li><a href="gallery.html" class="nav-link active">Gallery</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="booking.html" class="nav-link btn-nav-book">Book Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header-overlay"></div>
+        <div class="page-header-content">
+            <h1>Photo Gallery</h1>
+            <nav class="breadcrumb">
+                <a href="index.html">Home</a> <span>/</span> <span>Gallery</span>
+            </nav>
+        </div>
+    </section>
+
+    <!-- Gallery Filter -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <h2 class="section-title">Explore Mount Edge Hotel</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">Take a visual tour of our rooms, facilities, and the beautiful surroundings of Nuwara Eliya.</p>
+            </div>
+
+            <!-- Gallery Filter Buttons -->
+            <div class="gallery-filter text-center animate-on-scroll">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="hotel">Hotel</button>
+                <button class="filter-btn" data-filter="rooms">Rooms</button>
+                <button class="filter-btn" data-filter="bathrooms">Bathrooms</button>
+                <button class="filter-btn" data-filter="surroundings">Surroundings</button>
+            </div>
+
+            <!-- Gallery Grid -->
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- Hotel Images -->
+                <div class="gallery-item" data-category="hotel">
+                    <img src="images/hotel/hotel-front.jpg" alt="Mount Edge Hotel front view" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Hotel Front View</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="hotel">
+                    <img src="images/hotel/hotel-lobby.jpg" alt="Mount Edge Hotel lobby" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Hotel Interior</span>
+                    </div>
+                </div>
+
+                <!-- Room Images -->
+                <div class="gallery-item" data-category="rooms">
+                    <img src="images/rooms/single-1.jpg" alt="Single room at Mount Edge Hotel" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Single Room</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="rooms">
+                    <img src="images/rooms/single-2.jpg" alt="Single room interior" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Single Room Interior</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="rooms">
+                    <img src="images/rooms/double-1.jpg" alt="Double room at Mount Edge Hotel" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Double Room</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="rooms">
+                    <img src="images/rooms/double-2.jpg" alt="Double room interior" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Double Room Interior</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="rooms">
+                    <img src="images/rooms/triple-1.jpg" alt="Triple room at Mount Edge Hotel" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Triple Room</span>
+                    </div>
+                </div>
+
+                <!-- Bathroom Images -->
+                <div class="gallery-item" data-category="bathrooms">
+                    <img src="images/bathrooms/bathroom-1.jpg" alt="Attached bathroom" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Attached Bathroom</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="bathrooms">
+                    <img src="images/bathrooms/bathroom-2.jpg" alt="Bathroom with hot water shower" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Bathroom Facilities</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="bathrooms">
+                    <img src="images/bathrooms/bathroom-3.jpg" alt="Clean bathroom amenities" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Bathroom Amenities</span>
+                    </div>
+                </div>
+
+                <!-- Surroundings -->
+                <div class="gallery-item" data-category="surroundings">
+                    <img src="images/gallery/gallery-1.jpg" alt="Mountain views from Mount Edge Hotel" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Mountain Views</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="surroundings">
+                    <img src="images/gallery/gallery-2.jpg" alt="Nuwara Eliya scenery" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Nuwara Eliya Scenery</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="surroundings">
+                    <img src="images/gallery/gallery-3.jpg" alt="Beautiful surroundings of the hotel" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Hotel Surroundings</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section section-cta">
+        <div class="container text-center">
+            <h2>Like What You See?</h2>
+            <p>Experience Mount Edge Hotel in person. Book your stay and create your own memories in Nuwara Eliya.</p>
+            <a href="booking.html" class="btn btn-primary btn-lg">Book Now</a>
+            <a href="rooms.html" class="btn btn-secondary btn-lg">View Rooms &amp; Prices</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3 class="footer-title">Mount Edge Hotel</h3>
+                    <p>Your peaceful retreat in the beautiful hills of Nuwara Eliya.</p>
+                </div>
+                <div class="footer-col">
+                    <h3 class="footer-title">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="rooms.html">Rooms</a></li>
+                        <li><a href="booking.html">Book Now</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3 class="footer-title">Contact Us</h3>
+                    <ul class="footer-contact">
+                        <li>&#128205; No.73, Dharmapalapura, Blackpool, Nuwara Eliya</li>
+                        <li>&#128222; <a href="tel:+94777659300">+94 77 765 9300</a></li>
+                        <li>&#9993; <a href="mailto:mountedgehotel.lk@gmail.com">mountedgehotel.lk@gmail.com</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3 class="footer-title">Legal</h3>
+                    <ul class="footer-links">
+                        <li><a href="terms.html">Terms &amp; Conditions</a></li>
+                        <li><a href="terms.html#cancellation">Cancellation Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Mount Edge Hotel. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">&#8679;</button>
+
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" aria-label="Close">&times;</button>
+        <button class="lightbox-prev" aria-label="Previous">&#10094;</button>
+        <button class="lightbox-next" aria-label="Next">&#10095;</button>
+        <img class="lightbox-img" id="lightboxImg" src="" alt="">
+    </div>
+
+    <script src="js/config.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        // Gallery filter and lightbox
+        document.addEventListener('DOMContentLoaded', () => {
+            const filterBtns = document.querySelectorAll('.gallery-filter .filter-btn');
+            const items = document.querySelectorAll('.gallery-item');
+
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    filterBtns.forEach(b => b.classList.remove('active'));
+                    btn.classList.add('active');
+                    const filter = btn.dataset.filter;
+
+                    items.forEach(item => {
+                        if (filter === 'all' || item.dataset.category === filter) {
+                            item.style.display = '';
+                            item.style.animation = 'fadeIn 0.5s ease';
+                        } else {
+                            item.style.display = 'none';
+                        }
+                    });
+                });
+            });
+
+            // Gallery lightbox
+            const galleryImages = [];
+            items.forEach(item => {
+                const img = item.querySelector('img');
+                galleryImages.push({ src: img.src, alt: img.alt });
+
+                item.addEventListener('click', () => {
+                    const index = galleryImages.findIndex(g => g.src === img.src);
+                    if (typeof openLightbox === 'function') {
+                        openLightbox(img.src, img.alt, galleryImages, index);
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

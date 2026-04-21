@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Book your stay at Mount Edge Hotel, Nuwara Eliya. Easy online booking with flexible meal plans.">
+    <title>Book Your Stay | Mount Edge Hotel</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-text">Mount Edge</span>
+                <span class="logo-sub">Hotel</span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="rooms.html" class="nav-link">Rooms</a></li>
+                <li><a href="facilities.html" class="nav-link">Facilities</a></li>
+                <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="booking.html" class="nav-link btn-nav-book active">Book Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header-overlay"></div>
+        <div class="page-header-content">
+            <h1>Book Your Stay</h1>
+            <nav class="breadcrumb">
+                <a href="index.html">Home</a> <span>/</span> <span>Booking</span>
+            </nav>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section class="section booking-section">
+        <div class="container">
+            <div class="booking-layout">
+                <!-- Booking Form -->
+                <div class="booking-form-wrap">
+                    <h2>Reservation Details</h2>
+                    <form id="bookingForm" novalidate>
+                        <!-- Personal Information -->
+                        <div class="form-section">
+                            <h3>Personal Information</h3>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="fullName">Full Name <span class="required">*</span></label>
+                                    <input type="text" id="fullName" name="fullName" required placeholder="Enter your full name">
+                                    <span class="form-error" id="fullNameError"></span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Email Address <span class="required">*</span></label>
+                                    <input type="email" id="email" name="email" required placeholder="your@email.com">
+                                    <span class="form-error" id="emailError"></span>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="phone">Phone Number <span class="required">*</span></label>
+                                    <input type="tel" id="phone" name="phone" required placeholder="+94 XX XXX XXXX">
+                                    <span class="form-error" id="phoneError"></span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="nationality">Nationality <span class="required">*</span></label>
+                                    <select id="nationality" name="nationality" required>
+                                        <option value="">Select nationality</option>
+                                        <option value="Sri Lankan">Sri Lankan</option>
+                                        <option value="Indian">Indian</option>
+                                        <option value="British">British</option>
+                                        <option value="American">American</option>
+                                        <option value="Australian">Australian</option>
+                                        <option value="Canadian">Canadian</option>
+                                        <option value="German">German</option>
+                                        <option value="French">French</option>
+                                        <option value="Chinese">Chinese</option>
+                                        <option value="Japanese">Japanese</option>
+                                        <option value="South Korean">South Korean</option>
+                                        <option value="Russian">Russian</option>
+                                        <option value="Italian">Italian</option>
+                                        <option value="Dutch">Dutch</option>
+                                        <option value="Maldivian">Maldivian</option>
+                                        <option value="Other">Other</option>
+                                    </select>
+                                    <span class="form-error" id="nationalityError"></span>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="nicPassport">NIC / Passport Number <span class="required">*</span></label>
+                                <input type="text" id="nicPassport" name="nicPassport" required placeholder="Enter NIC or Passport number">
+                                <span class="form-error" id="nicPassportError"></span>
+                            </div>
+                        </div>
+
+                        <!-- Stay Details -->
+                        <div class="form-section">
+                            <h3>Stay Details</h3>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="checkIn">Check-in Date <span class="required">*</span></label>
+                                    <input type="date" id="checkIn" name="checkIn" required>
+                                    <span class="form-error" id="checkInError"></span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="checkOut">Check-out Date <span class="required">*</span></label>
+                                    <input type="date" id="checkOut" name="checkOut" required>
+                                    <span class="form-error" id="checkOutError"></span>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="adults">Number of Adults <span class="required">*</span></label>
+                                    <select id="adults" name="adults" required>
+                                        <option value="1">1 Adult</option>
+                                        <option value="2" selected>2 Adults</option>
+                                        <option value="3">3 Adults</option>
+                                        <option value="4">4 Adults</option>
+                                        <option value="5">5 Adults</option>
+                                        <option value="6">6 Adults</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="children">Number of Children</label>
+                                    <select id="children" name="children">
+                                        <option value="0" selected>No children</option>
+                                        <option value="1">1 Child</option>
+                                        <option value="2">2 Children</option>
+                                        <option value="3">3 Children</option>
+                                        <option value="4">4 Children</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Room Selection -->
+                        <div class="form-section">
+                            <h3>Room Selection</h3>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="roomType">Room Type <span class="required">*</span></label>
+                                    <select id="roomType" name="roomType" required>
+                                        <option value="">Select room type</option>
+                                        <option value="Single">Single Room</option>
+                                        <option value="Double">Double Room</option>
+                                        <option value="Triple">Triple Room</option>
+                                    </select>
+                                    <span class="form-error" id="roomTypeError"></span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="roomPreference">Room Preference</label>
+                                    <select id="roomPreference" name="roomPreference">
+                                        <option value="">No preference</option>
+                                        <!-- Populated by JS based on room type -->
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="mealPlan">Meal Plan <span class="required">*</span></label>
+                                <select id="mealPlan" name="mealPlan" required>
+                                    <option value="">Select meal plan</option>
+                                    <option value="roomOnly">Room Only</option>
+                                    <option value="halfBoard">Half Board (Breakfast + Dinner)</option>
+                                    <option value="fullBoard">Full Board (Breakfast + Lunch + Dinner)</option>
+                                </select>
+                                <span class="form-error" id="mealPlanError"></span>
+                            </div>
+                        </div>
+
+                        <!-- Special Requests -->
+                        <div class="form-section">
+                            <h3>Additional Information</h3>
+                            <div class="form-group">
+                                <label for="specialRequests">Special Requests</label>
+                                <textarea id="specialRequests" name="specialRequests" rows="3" placeholder="Any special requirements? (e.g., extra bed, dietary needs, airport transfer)"></textarea>
+                            </div>
+                            <div class="form-group form-checkbox">
+                                <input type="checkbox" id="agreeTerms" name="agreeTerms" required>
+                                <label for="agreeTerms">I agree to the <a href="terms.html" target="_blank">Terms &amp; Conditions</a> and <a href="terms.html#cancellation" target="_blank">Cancellation Policy</a> <span class="required">*</span></label>
+                                <span class="form-error" id="agreeTermsError"></span>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-lg btn-block" id="submitBooking">
+                            Confirm Booking
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Booking Summary Sidebar -->
+                <div class="booking-summary-wrap">
+                    <div class="booking-summary" id="bookingSummary">
+                        <h3>Booking Summary</h3>
+                        <div class="summary-placeholder">
+                            <p>Select your room type and dates to see the booking summary.</p>
+                        </div>
+                        <div class="summary-details" id="summaryDetails" style="display:none;">
+                            <div class="summary-row">
+                                <span>Room Type</span>
+                                <strong id="summaryRoomType">-</strong>
+                            </div>
+                            <div class="summary-row">
+                                <span>Meal Plan</span>
+                                <strong id="summaryMealPlan">-</strong>
+                            </div>
+                            <div class="summary-row">
+                                <span>Check-in</span>
+                                <strong id="summaryCheckIn">-</strong>
+                            </div>
+                            <div class="summary-row">
+                                <span>Check-out</span>
+                                <strong id="summaryCheckOut">-</strong>
+                            </div>
+                            <div class="summary-row">
+                                <span>Nights</span>
+                                <strong id="summaryNights">-</strong>
+                            </div>
+                            <div class="summary-row">
+                                <span>Guests</span>
+                                <strong id="summaryGuests">-</strong>
+                            </div>
+                            <hr>
+                            <div class="summary-row">
+                                <span>Price per Night</span>
+                                <strong id="summaryPricePerNight">-</strong>
+                            </div>
+                            <div class="summary-row summary-total">
+                                <span>Total Amount</span>
+                                <strong id="summaryTotal">Rs. 0</strong>
+                            </div>
+                        </div>
+                        <div class="summary-note">
+                            <p><small>Payment will be collected at check-in unless online payment is available. Your booking will be confirmed via email.</small></p>
+                        </div>
+                    </div>
+
+                    <!-- Hotel Info Card -->
+                    <div class="info-card">
+                        <h4>Need Help?</h4>
+                        <p>Contact us for assistance with your booking:</p>
+                        <ul>
+                            <li>&#128222; <a href="tel:+94777659300">+94 77 765 9300</a></li>
+                            <li>&#9993; <a href="mailto:mountedgehotel.lk@gmail.com">mountedgehotel.lk@gmail.com</a></li>
+                        </ul>
+                        <a href="https://wa.me/94777659300?text=Hi%2C%20I%20need%20help%20with%20a%20booking" class="btn btn-whatsapp btn-block" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3 class="footer-title">Mount Edge Hotel</h3>
+                    <p>Your peaceful retreat in the beautiful hills of Nuwara Eliya.</p>
+                </div>
+                <div class="footer-col">
+                    <h3 class="footer-title">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="rooms.html">Rooms</a></li>
+                        <li><a href="booking.html">Book Now</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3 class="footer-title">Contact Us</h3>
+                    <ul class="footer-contact">
+                        <li>&#128205; No.73, Dharmapalapura, Blackpool, Nuwara Eliya</li>
+                        <li>&#128222; <a href="tel:+94777659300">+94 77 765 9300</a></li>
+                        <li>&#9993; <a href="mailto:mountedgehotel.lk@gmail.com">mountedgehotel.lk@gmail.com</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3 class="footer-title">Legal</h3>
+                    <ul class="footer-links">
+                        <li><a href="terms.html">Terms &amp; Conditions</a></li>
+                        <li><a href="terms.html#cancellation">Cancellation Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Mount Edge Hotel. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">&#8679;</button>
+
+    <script src="js/config.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/booking.js"></script>
+</body>
+</html>

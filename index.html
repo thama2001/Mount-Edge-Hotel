@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Mount Edge Hotel - Your peaceful retreat in the hills of Nuwara Eliya, Sri Lanka. Comfortable rooms, stunning mountain views, and warm hospitality await you.">
+    <meta name="keywords" content="Mount Edge Hotel, Nuwara Eliya hotel, Sri Lanka accommodation, hill country hotel, budget hotel Nuwara Eliya">
+    <meta name="author" content="Mount Edge Hotel">
+    <title>Mount Edge Hotel | Nuwara Eliya, Sri Lanka</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Promo Banner -->
+    <div class="promo-banner" id="promoBanner">
+        <div class="container">
+            <p>Special Offer: <strong>15% off</strong> for bookings in April &amp; May! Use code: <strong>HILLSIDE15</strong></p>
+            <button class="promo-close" id="promoClose" aria-label="Close">&times;</button>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-text">Mount Edge</span>
+                <span class="logo-sub">Hotel</span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link active">Home</a></li>
+                <li><a href="rooms.html" class="nav-link">Rooms</a></li>
+                <li><a href="facilities.html" class="nav-link">Facilities</a></li>
+                <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="booking.html" class="nav-link btn-nav-book">Book Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title animate-on-scroll">Mount Edge Hotel</h1>
+            <p class="hero-subtitle animate-on-scroll">Your Peaceful Retreat in the Hills of Nuwara Eliya</p>
+            <p class="hero-text animate-on-scroll">Experience the charm of Sri Lanka's hill country with breathtaking mountain views, cool misty mornings, and warm hospitality.</p>
+            <div class="hero-buttons">
+                <a href="booking.html" class="btn btn-primary btn-lg">Book Now</a>
+                <a href="rooms.html" class="btn btn-secondary btn-lg">View Rooms</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Availability Search -->
+    <section class="availability-search" id="availabilitySearch">
+        <div class="container">
+            <form class="search-bar" id="availabilityForm">
+                <div class="search-field">
+                    <label for="searchCheckIn">Check-in</label>
+                    <input type="date" id="searchCheckIn" name="checkIn" required>
+                </div>
+                <div class="search-field">
+                    <label for="searchCheckOut">Check-out</label>
+                    <input type="date" id="searchCheckOut" name="checkOut" required>
+                </div>
+                <div class="search-field">
+                    <label for="searchRoomType">Room Type</label>
+                    <select id="searchRoomType" name="type">
+                        <option value="">Any Type</option>
+                        <option value="Single">Single</option>
+                        <option value="Double">Double</option>
+                        <option value="Triple">Triple</option>
+                    </select>
+                </div>
+                <div class="search-field">
+                    <label for="searchGuests">Guests</label>
+                    <select id="searchGuests" name="guests">
+                        <option value="1">1 Guest</option>
+                        <option value="2" selected>2 Guests</option>
+                        <option value="3">3 Guests</option>
+                        <option value="4">4 Guests</option>
+                        <option value="5">5+ Guests</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-accent btn-search">Check Availability</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- About Preview Section -->
+    <section class="section section-about" id="about">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <h2 class="section-title">Welcome to Mount Edge Hotel</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-image animate-on-scroll">
+                    <img src="images/hotel/hotel-front.jpg" alt="Mount Edge Hotel exterior" loading="lazy">
+                </div>
+                <div class="about-text animate-on-scroll">
+                    <h3>A Tranquil Escape in Sri Lanka's Hill Country</h3>
+                    <p>Nestled in the heart of Nuwara Eliya, Mount Edge Hotel offers a serene haven for travelers seeking the beauty of Sri Lanka's central highlands. Surrounded by lush tea plantations, misty mountains, and cool refreshing air, our hotel provides the perfect base for exploring the wonders of the hill country.</p>
+                    <p>Whether you're a couple on a romantic getaway, a family on holiday, or a solo traveler seeking peace, Mount Edge Hotel welcomes you with comfortable rooms, friendly service, and an unforgettable atmosphere.</p>
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <span class="feature-icon">&#9968;</span>
+                            <span>Mountain Views</span>
+                        </div>
+                        <div class="about-feature">
+                            <span class="feature-icon">&#9825;</span>
+                            <span>Family Friendly</span>
+                        </div>
+                        <div class="about-feature">
+                            <span class="feature-icon">&#9733;</span>
+                            <span>Warm Hospitality</span>
+                        </div>
+                    </div>
+                    <a href="about.html" class="btn btn-primary">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rooms Preview Section -->
+    <section class="section section-rooms section-alt" id="rooms">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <h2 class="section-title">Our Rooms</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">Choose from our comfortable Single, Double, and Triple rooms — each designed for a restful stay in the hills.</p>
+            </div>
+            <div class="rooms-preview-grid" id="roomsPreviewGrid">
+                <!-- Room cards loaded by JS -->
+            </div>
+            <div class="text-center mt-3">
+                <a href="rooms.html" class="btn btn-primary">View All Rooms</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Overview -->
+    <section class="section section-pricing" id="pricing">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <h2 class="section-title">Room Rates</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">Transparent pricing with flexible meal plans to suit your stay.</p>
+            </div>
+            <div class="pricing-grid animate-on-scroll">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Single Room</h3>
+                        <p>Ideal for solo travelers</p>
+                    </div>
+                    <div class="pricing-body">
+                        <div class="price-row">
+                            <span>Room Only</span>
+                            <span class="price">Rs. 12,000</span>
+                        </div>
+                        <div class="price-row">
+                            <span>Half Board</span>
+                            <span class="price">Rs. 15,000</span>
+                        </div>
+                        <div class="price-row featured">
+                            <span>Full Board</span>
+                            <span class="price">Rs. 18,000</span>
+                        </div>
+                    </div>
+                    <div class="pricing-footer">
+                        <a href="booking.html?type=Single" class="btn btn-primary btn-block">Book Single</a>
+                    </div>
+                </div>
+                <div class="pricing-card pricing-card-featured">
+                    <div class="pricing-badge">Most Popular</div>
+                    <div class="pricing-header">
+                        <h3>Double Room</h3>
+                        <p>Perfect for couples</p>
+                    </div>
+                    <div class="pricing-body">
+                        <div class="price-row">
+                            <span>Room Only</span>
+                            <span class="price">Rs. 15,500</span>
+                        </div>
+                        <div class="price-row">
+                            <span>Half Board</span>
+                            <span class="price">Rs. 18,500</span>
+                        </div>
+                        <div class="price-row featured">
+                            <span>Full Board</span>
+                            <span class="price">Rs. 24,500</span>
+                        </div>
+                    </div>
+                    <div class="pricing-footer">
+                        <a href="booking.html?type=Double" class="btn btn-accent btn-block">Book Double</a>
+                    </div>
+                </div>
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Triple Room</h3>
+                        <p>Great for families</p>
+                    </div>
+                    <div class="pricing-body">
+                        <div class="price-row">
+                            <span>Room Only</span>
+                            <span class="price">Rs. 18,000</span>
+                        </div>
+                        <div class="price-row">
+                            <span>Half Board</span>
+                            <span class="price">Rs. 22,500</span>
+                        </div>
+                        <div class="price-row featured">
+                            <span>Full Board</span>
+                            <span class="price">Rs. 24,500</span>
+                        </div>
+                    </div>
+                    <div class="pricing-footer">
+                        <a href="booking.html?type=Triple" class="btn btn-primary btn-block">Book Triple</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Facilities Preview -->
+    <section class="section section-facilities section-alt" id="facilities">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <h2 class="section-title">Our Facilities</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="facilities-grid animate-on-scroll">
+                <div class="facility-card">
+                    <div class="facility-icon">&#128246;</div>
+                    <h4>Free Wi-Fi</h4>
+                    <p>Stay connected with complimentary high-speed internet throughout the hotel.</p>
+                </div>
+                <div class="facility-card">
+                    <div class="facility-icon">&#128705;</div>
+                    <h4>Attached Bathroom</h4>
+                    <p>Every room features a private attached bathroom with hot water.</p>
+                </div>
+                <div class="facility-card">
+                    <div class="facility-icon">&#127860;</div>
+                    <h4>Dining Options</h4>
+                    <p>Enjoy delicious Sri Lankan and international cuisine with flexible meal plans.</p>
+                </div>
+                <div class="facility-card">
+                    <div class="facility-icon">&#128663;</div>
+                    <h4>Free Parking</h4>
+                    <p>Secure parking available for all guests at no additional charge.</p>
+                </div>
+                <div class="facility-card">
+                    <div class="facility-icon">&#127795;</div>
+                    <h4>Garden &amp; Views</h4>
+                    <p>Relax in our beautiful garden with stunning mountain scenery.</p>
+                </div>
+                <div class="facility-card">
+                    <div class="facility-icon">&#128100;</div>
+                    <h4>24/7 Reception</h4>
+                    <p>Our friendly staff is always available to assist you with anything you need.</p>
+                </div>
+            </div>
+            <div class="text-center mt-3">
+                <a href="facilities.html" class="btn btn-primary">View All Facilities</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section section-testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <h2 class="section-title">What Our Guests Say</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="testimonials-carousel" id="testimonialsCarousel">
+                <!-- Loaded by JS -->
+            </div>
+            <div class="carousel-dots" id="carouselDots"></div>
+        </div>
+    </section>
+
+    <!-- Nearby Attractions -->
+    <section class="section section-attractions section-alt">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <h2 class="section-title">Explore Nuwara Eliya</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">Discover the enchanting attractions near Mount Edge Hotel.</p>
+            </div>
+            <div class="attractions-grid animate-on-scroll">
+                <div class="attraction-card">
+                    <div class="attraction-icon">&#127811;</div>
+                    <h4>Tea Plantations</h4>
+                    <p>Visit world-famous Ceylon tea estates and enjoy factory tours with tea tasting experiences.</p>
+                    <span class="attraction-distance">5 km away</span>
+                </div>
+                <div class="attraction-card">
+                    <div class="attraction-icon">&#127758;</div>
+                    <h4>Gregory Lake</h4>
+                    <p>A beautiful lakeside retreat perfect for boat rides, jogging, and picnics.</p>
+                    <span class="attraction-distance">3 km away</span>
+                </div>
+                <div class="attraction-card">
+                    <div class="attraction-icon">&#127800;</div>
+                    <h4>Hakgala Botanical Garden</h4>
+                    <p>One of Sri Lanka's finest botanical gardens with exotic plants and stunning orchids.</p>
+                    <span class="attraction-distance">8 km away</span>
+                </div>
+                <div class="attraction-card">
+                    <div class="attraction-icon">&#9968;</div>
+                    <h4>Horton Plains</h4>
+                    <p>A UNESCO World Heritage Site featuring the famous World's End cliff and Baker's Falls.</p>
+                    <span class="attraction-distance">30 km away</span>
+                </div>
+                <div class="attraction-card">
+                    <div class="attraction-icon">&#128167;</div>
+                    <h4>Lovers Leap Waterfall</h4>
+                    <p>A picturesque waterfall surrounded by tea plantations and lush greenery.</p>
+                    <span class="attraction-distance">10 km away</span>
+                </div>
+                <div class="attraction-card">
+                    <div class="attraction-icon">&#9962;</div>
+                    <h4>Seetha Amman Temple</h4>
+                    <p>A vibrant Hindu temple with links to the ancient Ramayana epic.</p>
+                    <span class="attraction-distance">12 km away</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section section-faq" id="faq">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="faq-list animate-on-scroll">
+                <div class="faq-item">
+                    <button class="faq-question">What are the check-in and check-out times?</button>
+                    <div class="faq-answer">
+                        <p>Check-in time is 2:00 PM and check-out time is 11:00 AM. Early check-in and late check-out may be available upon request, subject to availability.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">What meal plans are available?</button>
+                    <div class="faq-answer">
+                        <p>We offer three meal plans: <strong>Room Only</strong> (accommodation only), <strong>Half Board</strong> (breakfast and dinner included), and <strong>Full Board</strong> (breakfast, lunch, and dinner included). You can select your preferred plan during booking.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Is parking available at the hotel?</button>
+                    <div class="faq-answer">
+                        <p>Yes, we provide free secure parking for all our guests. The parking area is located within the hotel premises.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">How far is the hotel from Nuwara Eliya town?</button>
+                    <div class="faq-answer">
+                        <p>Mount Edge Hotel is located in Blackpool, Nuwara Eliya, approximately 2 km from the town center. Local transport is easily available.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Do you offer airport transfers?</button>
+                    <div class="faq-answer">
+                        <p>We can arrange transportation from Bandaranaike International Airport (BIA) or any other location in Sri Lanka. Please contact us in advance to arrange your transfer.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">What is the cancellation policy?</button>
+                    <div class="faq-answer">
+                        <p>Cancellations made 48 hours or more before check-in receive a full refund. Cancellations within 48 hours are charged one night's stay. No-shows are charged the full booking amount. Please see our <a href="terms.html">Terms &amp; Cancellation Policy</a> for details.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Is the hotel suitable for families with children?</button>
+                    <div class="faq-answer">
+                        <p>Absolutely! Mount Edge Hotel is very family-friendly. Our Triple Rooms are ideal for families, and children under 5 stay free when sharing a room with parents. We can also arrange extra beds upon request.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="section section-newsletter section-alt">
+        <div class="container">
+            <div class="newsletter-content animate-on-scroll">
+                <h2>Stay Updated</h2>
+                <p>Subscribe to receive special offers, travel tips, and the latest news from Mount Edge Hotel.</p>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" id="newsletterEmail" placeholder="Enter your email address" required>
+                    <button type="submit" class="btn btn-accent">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3 class="footer-title">Mount Edge Hotel</h3>
+                    <p>Your peaceful retreat in the beautiful hills of Nuwara Eliya. Experience comfort, nature, and genuine Sri Lankan hospitality.</p>
+                </div>
+                <div class="footer-col">
+                    <h3 class="footer-title">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="rooms.html">Rooms</a></li>
+                        <li><a href="booking.html">Book Now</a></li>
+                        <li><a href="facilities.html">Facilities</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3 class="footer-title">Contact Us</h3>
+                    <ul class="footer-contact">
+                        <li>&#128205; No.73, Dharmapalapura, Blackpool, Nuwara Eliya, Sri Lanka</li>
+                        <li>&#128222; <a href="tel:+94777659300">+94 77 765 9300</a></li>
+                        <li>&#9993; <a href="mailto:mountedgehotel.lk@gmail.com">mountedgehotel.lk@gmail.com</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3 class="footer-title">Legal</h3>
+                    <ul class="footer-links">
+                        <li><a href="terms.html">Terms &amp; Conditions</a></li>
+                        <li><a href="terms.html#cancellation">Cancellation Policy</a></li>
+                        <li><a href="terms.html#privacy">Privacy Policy</a></li>
+                        <li><a href="contact.html">Support</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Mount Edge Hotel. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">&#8679;</button>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" aria-label="Close">&times;</button>
+        <button class="lightbox-prev" aria-label="Previous">&#10094;</button>
+        <button class="lightbox-next" aria-label="Next">&#10095;</button>
+        <img class="lightbox-img" id="lightboxImg" src="" alt="">
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/config.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        // Load room previews on homepage (one of each type)
+        document.addEventListener('DOMContentLoaded', async () => {
+            try {
+                const response = await fetch('data/rooms.json');
+                const rooms = await response.json();
+                const grid = document.getElementById('roomsPreviewGrid');
+                if (!grid) return;
+
+                const types = ['Single', 'Double', 'Triple'];
+                const previews = types.map(type => rooms.find(r => r.type === type)).filter(Boolean);
+
+                grid.innerHTML = previews.map(room => `
+                    <div class="room-card animate-on-scroll">
+                        <div class="room-card-image">
+                            <img src="${room.images[0]}" alt="${room.type} Room" loading="lazy">
+                            <span class="room-badge ${room.available ? 'badge-available' : 'badge-booked'}">
+                                ${room.available ? 'Available' : 'Booked'}
+                            </span>
+                        </div>
+                        <div class="room-card-body">
+                            <h3>${room.type} Room</h3>
+                            <p class="room-card-desc">${room.description.substring(0, 100)}...</p>
+                            <div class="room-card-meta">
+                                <span>&#128716; ${room.bedType}</span>
+                                <span>&#128101; Up to ${room.occupancy.adults + room.occupancy.children} guests</span>
+                            </div>
+                            <div class="room-card-price">
+                                <span class="price-label">From</span>
+                                <span class="price-amount">Rs. ${room.pricePlans.roomOnly.toLocaleString()}</span>
+                                <span class="price-period">/ night</span>
+                            </div>
+                            <a href="room-details.html?id=${room.id}" class="btn btn-primary btn-block">View Details</a>
+                        </div>
+                    </div>
+                `).join('');
+            } catch (e) {
+                console.log('Room data not loaded:', e.message);
+            }
+        });
+    </script>
+</body>
+</html>

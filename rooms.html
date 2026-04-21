@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse rooms at Mount Edge Hotel, Nuwara Eliya. Single, Double, and Triple rooms with flexible meal plans starting from Rs. 12,000 per night.">
+    <title>Our Rooms | Mount Edge Hotel</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-text">Mount Edge</span>
+                <span class="logo-sub">Hotel</span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="rooms.html" class="nav-link active">Rooms</a></li>
+                <li><a href="facilities.html" class="nav-link">Facilities</a></li>
+                <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="booking.html" class="nav-link btn-nav-book">Book Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header-overlay"></div>
+        <div class="page-header-content">
+            <h1>Our Rooms</h1>
+            <nav class="breadcrumb">
+                <a href="index.html">Home</a> <span>/</span> <span>Rooms</span>
+            </nav>
+        </div>
+    </section>
+
+    <!-- Filter Bar -->
+    <section class="section filter-section">
+        <div class="container">
+            <div class="filter-info" id="filterInfo" style="display:none;">
+                <p>Showing results for your search. <button class="btn-link" id="clearFilters">Clear filters</button></p>
+            </div>
+            <div class="filter-bar">
+                <div class="filter-group">
+                    <label>Room Type</label>
+                    <div class="filter-buttons" id="typeFilter">
+                        <button class="filter-btn active" data-type="All">All</button>
+                        <button class="filter-btn" data-type="Single">Single</button>
+                        <button class="filter-btn" data-type="Double">Double</button>
+                        <button class="filter-btn" data-type="Triple">Triple</button>
+                    </div>
+                </div>
+                <div class="filter-group">
+                    <label>Availability</label>
+                    <select id="availFilter" class="filter-select">
+                        <option value="All">All</option>
+                        <option value="Available">Available</option>
+                        <option value="Booked">Booked</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label>Sort By</label>
+                    <select id="sortFilter" class="filter-select">
+                        <option value="default">Default</option>
+                        <option value="price-low">Price: Low to High</option>
+                        <option value="price-high">Price: High to Low</option>
+                        <option value="room-number">Room Number</option>
+                    </select>
+                </div>
+            </div>
+            <div class="rooms-count" id="roomsCount"></div>
+        </div>
+    </section>
+
+    <!-- Rooms Grid -->
+    <section class="section rooms-section">
+        <div class="container">
+            <div class="rooms-grid" id="roomsGrid">
+                <div class="loading-spinner">
+                    <div class="spinner"></div>
+                    <p>Loading rooms...</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Room Comparison -->
+    <section class="section section-alt">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Compare Room Types</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="comparison-table-wrap">
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>Feature</th>
+                            <th>Single Room</th>
+                            <th>Double Room</th>
+                            <th>Triple Room</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Bed Type</td>
+                            <td>Single Bed</td>
+                            <td>Double / King Bed</td>
+                            <td>Twin + Single / King + Single</td>
+                        </tr>
+                        <tr>
+                            <td>Max Guests</td>
+                            <td>1 Adult</td>
+                            <td>2 Adults + 1 Child</td>
+                            <td>3 Adults + 2 Children</td>
+                        </tr>
+                        <tr>
+                            <td>Room Only</td>
+                            <td>Rs. 12,000</td>
+                            <td>Rs. 15,500</td>
+                            <td>Rs. 18,000</td>
+                        </tr>
+                        <tr>
+                            <td>Half Board</td>
+                            <td>Rs. 15,000</td>
+                            <td>Rs. 18,500</td>
+                            <td>Rs. 22,500</td>
+                        </tr>
+                        <tr>
+                            <td>Full Board</td>
+                            <td>Rs. 18,000</td>
+                            <td>Rs. 24,500</td>
+                            <td>Rs. 24,500</td>
+                        </tr>
+                        <tr>
+                            <td>Attached Bathroom</td>
+                            <td>&#10003;</td>
+                            <td>&#10003;</td>
+                            <td>&#10003;</td>
+                        </tr>
+                        <tr>
+                            <td>Hot Water</td>
+                            <td>&#10003;</td>
+                            <td>&#10003;</td>
+                            <td>&#10003;</td>
+                        </tr>
+                        <tr>
+                            <td>Free Wi-Fi</td>
+                            <td>&#10003;</td>
+                            <td>&#10003;</td>
+                            <td>&#10003;</td>
+                        </tr>
+                        <tr>
+                            <td>Wardrobe</td>
+                            <td>&#10003;</td>
+                            <td>&#10003;</td>
+                            <td>&#10003;</td>
+                        </tr>
+                        <tr>
+                            <td>Mountain View</td>
+                            <td>Select Rooms</td>
+                            <td>&#10003;</td>
+                            <td>&#10003;</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3 class="footer-title">Mount Edge Hotel</h3>
+                    <p>Your peaceful retreat in the beautiful hills of Nuwara Eliya.</p>
+                </div>
+                <div class="footer-col">
+                    <h3 class="footer-title">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="rooms.html">Rooms</a></li>
+                        <li><a href="booking.html">Book Now</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3 class="footer-title">Contact Us</h3>
+                    <ul class="footer-contact">
+                        <li>&#128205; No.73, Dharmapalapura, Blackpool, Nuwara Eliya</li>
+                        <li>&#128222; <a href="tel:+94777659300">+94 77 765 9300</a></li>
+                        <li>&#9993; <a href="mailto:mountedgehotel.lk@gmail.com">mountedgehotel.lk@gmail.com</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3 class="footer-title">Legal</h3>
+                    <ul class="footer-links">
+                        <li><a href="terms.html">Terms &amp; Conditions</a></li>
+                        <li><a href="terms.html#cancellation">Cancellation Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Mount Edge Hotel. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">&#8679;</button>
+
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" aria-label="Close">&times;</button>
+        <button class="lightbox-prev" aria-label="Previous">&#10094;</button>
+        <button class="lightbox-next" aria-label="Next">&#10095;</button>
+        <img class="lightbox-img" id="lightboxImg" src="" alt="">
+    </div>
+
+    <script src="js/config.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/rooms.js"></script>
+</body>
+</html>
